@@ -6,7 +6,7 @@ class Ripcord < Formula
   sha256 "04cb6811b86a4185da0c9fd33bfd94041d1bb236c2301c546c025e0d5e7a0d5d"
   license "MIT"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   def install
     bin.install "ripcord"
